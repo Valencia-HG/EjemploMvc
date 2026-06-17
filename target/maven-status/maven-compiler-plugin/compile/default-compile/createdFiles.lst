@@ -1,0 +1,6 @@
+ec\edu\espoch\ejemplomvc\view\Vista.class
+ec\edu\espoch\ejemplomvc\model\objetos\Calculadora.class
+ec\edu\espoch\ejemplomvc\controller\ControlCalculadora.class
+ec\edu\espoch\ejemplomvc\model\accesos\Calculadoras.class
+ec\edu\espoch\ejemplomvc\EjemploMvc.class
+ec\edu\espoch\ejemplomvc\model\interfaces\InterCalculadora.class
